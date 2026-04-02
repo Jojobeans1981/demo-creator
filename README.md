@@ -54,7 +54,7 @@ This repo includes `render.yaml` for Blueprint deployment.
 
 One-click Blueprint link:
 
-`https://render.com/deploy?repo=https://github.com/Jojobeans1981/demo-maker`
+`https://render.com/deploy?repo=https://github.com/Jojobeans1981/demo-creator`
 
 Manual settings if needed:
 
