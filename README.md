@@ -48,6 +48,19 @@ Returns a generated storyboard response and a bundled sample video URL.
 
 ## Deploy
 
+### Railway
+
+This repo includes `railway.json` for Railway config-as-code.
+
+Import this GitHub repo into Railway and it should detect the Dockerfile automatically.
+
+Manual settings if Railway asks:
+
+- Source repo: `Jojobeans1981/demo-creator`
+- Builder: `Dockerfile`
+- Start command: leave default from `Dockerfile`
+- Health check path: `/api/health`
+
 ### Render
 
 This repo includes `render.yaml` for Blueprint deployment.
